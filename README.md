@@ -6,7 +6,6 @@ An old Spotify vinyl player, kept for history. See [vinyl-player-for-spotify](ht
 
 </div>
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 20** or newer.
@@ -29,7 +28,6 @@ An old Spotify vinyl player, kept for history. See [vinyl-player-for-spotify](ht
    ```sh
    node server.js
    ```
-<!-- run-steps:end -->
 
 ## Licence
 
